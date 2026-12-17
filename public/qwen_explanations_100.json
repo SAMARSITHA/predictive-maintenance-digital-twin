@@ -1,0 +1,1402 @@
+[
+  {
+    "engine_id": 1,
+    "qwen_input": {
+      "predicted_rul": 116.888,
+      "uncertainty_std": 9.871,
+      "lower_95_rul": 78.993,
+      "upper_95_rul": 125.0,
+      "actual_rul": 112.0,
+      "prediction_error": 4.888,
+      "absolute_error": 4.888,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 1 has a predicted remaining useful life of 116.9 cycles. The model's calibrated 95% prediction interval is 79.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 4.9 cycles. The observed test-set RUL is 112.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.9 cycles."
+  },
+  {
+    "engine_id": 2,
+    "qwen_input": {
+      "predicted_rul": 121.87,
+      "uncertainty_std": 10.893,
+      "lower_95_rul": 80.05,
+      "upper_95_rul": 125.0,
+      "actual_rul": 98.0,
+      "prediction_error": 23.87,
+      "absolute_error": 23.87,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 2 has a predicted remaining useful life of 121.9 cycles. The model's calibrated 95% prediction interval is 80.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 23.9 cycles. The observed test-set RUL is 98.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.9 cycles."
+  },
+  {
+    "engine_id": 3,
+    "qwen_input": {
+      "predicted_rul": 46.452,
+      "uncertainty_std": 4.811,
+      "lower_95_rul": 27.983,
+      "upper_95_rul": 64.922,
+      "actual_rul": 69.0,
+      "prediction_error": -22.548,
+      "absolute_error": 22.548,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 3 has a predicted remaining useful life of 46.5 cycles. The model's calibrated 95% prediction interval is 28.0 to 64.9 cycles. The point prediction underestimates the observed RUL by 22.5 cycles. The observed test-set RUL is 69.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.8 cycles."
+  },
+  {
+    "engine_id": 4,
+    "qwen_input": {
+      "predicted_rul": 84.473,
+      "uncertainty_std": 8.099,
+      "lower_95_rul": 53.379,
+      "upper_95_rul": 115.568,
+      "actual_rul": 82.0,
+      "prediction_error": 2.473,
+      "absolute_error": 2.473,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 4 has a predicted remaining useful life of 84.5 cycles. The model's calibrated 95% prediction interval is 53.4 to 115.6 cycles. The point prediction overestimates the observed RUL by 2.5 cycles. The observed test-set RUL is 82.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.1 cycles."
+  },
+  {
+    "engine_id": 5,
+    "qwen_input": {
+      "predicted_rul": 107.083,
+      "uncertainty_std": 9.32,
+      "lower_95_rul": 71.304,
+      "upper_95_rul": 125.0,
+      "actual_rul": 91.0,
+      "prediction_error": 16.083,
+      "absolute_error": 16.083,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 5 has a predicted remaining useful life of 107.1 cycles. The model's calibrated 95% prediction interval is 71.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 16.1 cycles. The observed test-set RUL is 91.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.3 cycles."
+  },
+  {
+    "engine_id": 6,
+    "qwen_input": {
+      "predicted_rul": 117.308,
+      "uncertainty_std": 10.527,
+      "lower_95_rul": 76.892,
+      "upper_95_rul": 125.0,
+      "actual_rul": 93.0,
+      "prediction_error": 24.308,
+      "absolute_error": 24.308,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 6 has a predicted remaining useful life of 117.3 cycles. The model's calibrated 95% prediction interval is 76.9 to 125.0 cycles. The point prediction overestimates the observed RUL by 24.3 cycles. The observed test-set RUL is 93.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.5 cycles."
+  },
+  {
+    "engine_id": 7,
+    "qwen_input": {
+      "predicted_rul": 111.168,
+      "uncertainty_std": 9.874,
+      "lower_95_rul": 73.26,
+      "upper_95_rul": 125.0,
+      "actual_rul": 91.0,
+      "prediction_error": 20.168,
+      "absolute_error": 20.168,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 7 has a predicted remaining useful life of 111.2 cycles. The model's calibrated 95% prediction interval is 73.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 20.2 cycles. The observed test-set RUL is 91.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.9 cycles."
+  },
+  {
+    "engine_id": 8,
+    "qwen_input": {
+      "predicted_rul": 111.891,
+      "uncertainty_std": 10.378,
+      "lower_95_rul": 72.046,
+      "upper_95_rul": 125.0,
+      "actual_rul": 95.0,
+      "prediction_error": 16.891,
+      "absolute_error": 16.891,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 8 has a predicted remaining useful life of 111.9 cycles. The model's calibrated 95% prediction interval is 72.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 16.9 cycles. The observed test-set RUL is 95.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.4 cycles."
+  },
+  {
+    "engine_id": 9,
+    "qwen_input": {
+      "predicted_rul": 118.637,
+      "uncertainty_std": 11.027,
+      "lower_95_rul": 76.302,
+      "upper_95_rul": 125.0,
+      "actual_rul": 111.0,
+      "prediction_error": 7.637,
+      "absolute_error": 7.637,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 9 has a predicted remaining useful life of 118.6 cycles. The model's calibrated 95% prediction interval is 76.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 7.6 cycles. The observed test-set RUL is 111.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 11.0 cycles."
+  },
+  {
+    "engine_id": 10,
+    "qwen_input": {
+      "predicted_rul": 106.07,
+      "uncertainty_std": 9.569,
+      "lower_95_rul": 69.334,
+      "upper_95_rul": 125.0,
+      "actual_rul": 96.0,
+      "prediction_error": 10.07,
+      "absolute_error": 10.07,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 10 has a predicted remaining useful life of 106.1 cycles. The model's calibrated 95% prediction interval is 69.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 10.1 cycles. The observed test-set RUL is 96.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.6 cycles."
+  },
+  {
+    "engine_id": 11,
+    "qwen_input": {
+      "predicted_rul": 79.332,
+      "uncertainty_std": 8.206,
+      "lower_95_rul": 47.829,
+      "upper_95_rul": 110.834,
+      "actual_rul": 97.0,
+      "prediction_error": -17.668,
+      "absolute_error": 17.668,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 11 has a predicted remaining useful life of 79.3 cycles. The model's calibrated 95% prediction interval is 47.8 to 110.8 cycles. The point prediction underestimates the observed RUL by 17.7 cycles. The observed test-set RUL is 97.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.2 cycles."
+  },
+  {
+    "engine_id": 12,
+    "qwen_input": {
+      "predicted_rul": 104.843,
+      "uncertainty_std": 8.848,
+      "lower_95_rul": 70.875,
+      "upper_95_rul": 125.0,
+      "actual_rul": 124.0,
+      "prediction_error": -19.157,
+      "absolute_error": 19.157,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 12 has a predicted remaining useful life of 104.8 cycles. The model's calibrated 95% prediction interval is 70.9 to 125.0 cycles. The point prediction underestimates the observed RUL by 19.2 cycles. The observed test-set RUL is 124.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.8 cycles."
+  },
+  {
+    "engine_id": 13,
+    "qwen_input": {
+      "predicted_rul": 93.56,
+      "uncertainty_std": 8.848,
+      "lower_95_rul": 59.593,
+      "upper_95_rul": 125.0,
+      "actual_rul": 95.0,
+      "prediction_error": -1.44,
+      "absolute_error": 1.44,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 13 has a predicted remaining useful life of 93.6 cycles. The model's calibrated 95% prediction interval is 59.6 to 125.0 cycles. The point prediction underestimates the observed RUL by 1.4 cycles. The observed test-set RUL is 95.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.8 cycles."
+  },
+  {
+    "engine_id": 14,
+    "qwen_input": {
+      "predicted_rul": 115.729,
+      "uncertainty_std": 10.763,
+      "lower_95_rul": 74.406,
+      "upper_95_rul": 125.0,
+      "actual_rul": 107.0,
+      "prediction_error": 8.729,
+      "absolute_error": 8.729,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 14 has a predicted remaining useful life of 115.7 cycles. The model's calibrated 95% prediction interval is 74.4 to 125.0 cycles. The point prediction overestimates the observed RUL by 8.7 cycles. The observed test-set RUL is 107.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.8 cycles."
+  },
+  {
+    "engine_id": 15,
+    "qwen_input": {
+      "predicted_rul": 107.618,
+      "uncertainty_std": 9.853,
+      "lower_95_rul": 69.791,
+      "upper_95_rul": 125.0,
+      "actual_rul": 83.0,
+      "prediction_error": 24.618,
+      "absolute_error": 24.618,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 15 has a predicted remaining useful life of 107.6 cycles. The model's calibrated 95% prediction interval is 69.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 24.6 cycles. The observed test-set RUL is 83.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.9 cycles."
+  },
+  {
+    "engine_id": 16,
+    "qwen_input": {
+      "predicted_rul": 91.082,
+      "uncertainty_std": 9.402,
+      "lower_95_rul": 54.986,
+      "upper_95_rul": 125.0,
+      "actual_rul": 84.0,
+      "prediction_error": 7.082,
+      "absolute_error": 7.082,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 16 has a predicted remaining useful life of 91.1 cycles. The model's calibrated 95% prediction interval is 55.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 7.1 cycles. The observed test-set RUL is 84.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.4 cycles."
+  },
+  {
+    "engine_id": 17,
+    "qwen_input": {
+      "predicted_rul": 42.204,
+      "uncertainty_std": 4.804,
+      "lower_95_rul": 23.761,
+      "upper_95_rul": 60.646,
+      "actual_rul": 50.0,
+      "prediction_error": -7.796,
+      "absolute_error": 7.796,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 17 has a predicted remaining useful life of 42.2 cycles. The model's calibrated 95% prediction interval is 23.8 to 60.6 cycles. The point prediction underestimates the observed RUL by 7.8 cycles. The observed test-set RUL is 50.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.8 cycles."
+  },
+  {
+    "engine_id": 18,
+    "qwen_input": {
+      "predicted_rul": 29.978,
+      "uncertainty_std": 3.509,
+      "lower_95_rul": 16.506,
+      "upper_95_rul": 43.45,
+      "actual_rul": 28.0,
+      "prediction_error": 1.978,
+      "absolute_error": 1.978,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 18 has a predicted remaining useful life of 30.0 cycles. The model's calibrated 95% prediction interval is 16.5 to 43.4 cycles. The point prediction overestimates the observed RUL by 2.0 cycles. The observed test-set RUL is 28.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.5 cycles."
+  },
+  {
+    "engine_id": 19,
+    "qwen_input": {
+      "predicted_rul": 94.971,
+      "uncertainty_std": 9.546,
+      "lower_95_rul": 58.323,
+      "upper_95_rul": 125.0,
+      "actual_rul": 87.0,
+      "prediction_error": 7.971,
+      "absolute_error": 7.971,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 19 has a predicted remaining useful life of 95.0 cycles. The model's calibrated 95% prediction interval is 58.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 8.0 cycles. The observed test-set RUL is 87.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.5 cycles."
+  },
+  {
+    "engine_id": 20,
+    "qwen_input": {
+      "predicted_rul": 16.685,
+      "uncertainty_std": 2.959,
+      "lower_95_rul": 5.323,
+      "upper_95_rul": 28.047,
+      "actual_rul": 16.0,
+      "prediction_error": 0.685,
+      "absolute_error": 0.685,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 20 has a predicted remaining useful life of 16.7 cycles. The model's calibrated 95% prediction interval is 5.3 to 28.0 cycles. The point prediction overestimates the observed RUL by 0.7 cycles. The observed test-set RUL is 16.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.0 cycles."
+  },
+  {
+    "engine_id": 21,
+    "qwen_input": {
+      "predicted_rul": 70.648,
+      "uncertainty_std": 8.447,
+      "lower_95_rul": 38.22,
+      "upper_95_rul": 103.077,
+      "actual_rul": 57.0,
+      "prediction_error": 13.648,
+      "absolute_error": 13.648,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 21 has a predicted remaining useful life of 70.6 cycles. The model's calibrated 95% prediction interval is 38.2 to 103.1 cycles. The point prediction overestimates the observed RUL by 13.6 cycles. The observed test-set RUL is 57.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.4 cycles."
+  },
+  {
+    "engine_id": 22,
+    "qwen_input": {
+      "predicted_rul": 120.509,
+      "uncertainty_std": 10.078,
+      "lower_95_rul": 81.818,
+      "upper_95_rul": 125.0,
+      "actual_rul": 111.0,
+      "prediction_error": 9.509,
+      "absolute_error": 9.509,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 22 has a predicted remaining useful life of 120.5 cycles. The model's calibrated 95% prediction interval is 81.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 9.5 cycles. The observed test-set RUL is 111.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.1 cycles."
+  },
+  {
+    "engine_id": 23,
+    "qwen_input": {
+      "predicted_rul": 121.763,
+      "uncertainty_std": 10.469,
+      "lower_95_rul": 81.573,
+      "upper_95_rul": 125.0,
+      "actual_rul": 113.0,
+      "prediction_error": 8.763,
+      "absolute_error": 8.763,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 23 has a predicted remaining useful life of 121.8 cycles. The model's calibrated 95% prediction interval is 81.6 to 125.0 cycles. The point prediction overestimates the observed RUL by 8.8 cycles. The observed test-set RUL is 113.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.5 cycles."
+  },
+  {
+    "engine_id": 24,
+    "qwen_input": {
+      "predicted_rul": 15.544,
+      "uncertainty_std": 2.555,
+      "lower_95_rul": 5.734,
+      "upper_95_rul": 25.355,
+      "actual_rul": 20.0,
+      "prediction_error": -4.456,
+      "absolute_error": 4.456,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 24 has a predicted remaining useful life of 15.5 cycles. The model's calibrated 95% prediction interval is 5.7 to 25.4 cycles. The point prediction underestimates the observed RUL by 4.5 cycles. The observed test-set RUL is 20.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.6 cycles."
+  },
+  {
+    "engine_id": 25,
+    "qwen_input": {
+      "predicted_rul": 109.337,
+      "uncertainty_std": 10.039,
+      "lower_95_rul": 70.794,
+      "upper_95_rul": 125.0,
+      "actual_rul": 145.0,
+      "prediction_error": -35.663,
+      "absolute_error": 35.663,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 25 has a predicted remaining useful life of 109.3 cycles. The model's calibrated 95% prediction interval is 70.8 to 125.0 cycles. The point prediction underestimates the observed RUL by 35.7 cycles. The observed test-set RUL is 145.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.0 cycles."
+  },
+  {
+    "engine_id": 26,
+    "qwen_input": {
+      "predicted_rul": 115.673,
+      "uncertainty_std": 9.003,
+      "lower_95_rul": 81.107,
+      "upper_95_rul": 125.0,
+      "actual_rul": 119.0,
+      "prediction_error": -3.327,
+      "absolute_error": 3.327,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 26 has a predicted remaining useful life of 115.7 cycles. The model's calibrated 95% prediction interval is 81.1 to 125.0 cycles. The point prediction underestimates the observed RUL by 3.3 cycles. The observed test-set RUL is 119.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.0 cycles."
+  },
+  {
+    "engine_id": 27,
+    "qwen_input": {
+      "predicted_rul": 92.441,
+      "uncertainty_std": 8.668,
+      "lower_95_rul": 59.163,
+      "upper_95_rul": 125.0,
+      "actual_rul": 66.0,
+      "prediction_error": 26.441,
+      "absolute_error": 26.441,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 27 has a predicted remaining useful life of 92.4 cycles. The model's calibrated 95% prediction interval is 59.2 to 125.0 cycles. The point prediction overestimates the observed RUL by 26.4 cycles. The observed test-set RUL is 66.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.7 cycles."
+  },
+  {
+    "engine_id": 28,
+    "qwen_input": {
+      "predicted_rul": 113.559,
+      "uncertainty_std": 8.521,
+      "lower_95_rul": 80.846,
+      "upper_95_rul": 125.0,
+      "actual_rul": 97.0,
+      "prediction_error": 16.559,
+      "absolute_error": 16.559,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 28 has a predicted remaining useful life of 113.6 cycles. The model's calibrated 95% prediction interval is 80.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 16.6 cycles. The observed test-set RUL is 97.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.5 cycles."
+  },
+  {
+    "engine_id": 29,
+    "qwen_input": {
+      "predicted_rul": 107.369,
+      "uncertainty_std": 9.714,
+      "lower_95_rul": 70.075,
+      "upper_95_rul": 125.0,
+      "actual_rul": 90.0,
+      "prediction_error": 17.369,
+      "absolute_error": 17.369,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 29 has a predicted remaining useful life of 107.4 cycles. The model's calibrated 95% prediction interval is 70.1 to 125.0 cycles. The point prediction overestimates the observed RUL by 17.4 cycles. The observed test-set RUL is 90.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.7 cycles."
+  },
+  {
+    "engine_id": 30,
+    "qwen_input": {
+      "predicted_rul": 108.557,
+      "uncertainty_std": 9.214,
+      "lower_95_rul": 73.181,
+      "upper_95_rul": 125.0,
+      "actual_rul": 115.0,
+      "prediction_error": -6.443,
+      "absolute_error": 6.443,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 30 has a predicted remaining useful life of 108.6 cycles. The model's calibrated 95% prediction interval is 73.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 6.4 cycles. The observed test-set RUL is 115.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.2 cycles."
+  },
+  {
+    "engine_id": 31,
+    "qwen_input": {
+      "predicted_rul": 9.242,
+      "uncertainty_std": 1.752,
+      "lower_95_rul": 2.516,
+      "upper_95_rul": 15.969,
+      "actual_rul": 8.0,
+      "prediction_error": 1.242,
+      "absolute_error": 1.242,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 31 has a predicted remaining useful life of 9.2 cycles. The model's calibrated 95% prediction interval is 2.5 to 16.0 cycles. The point prediction overestimates the observed RUL by 1.2 cycles. The observed test-set RUL is 8.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.8 cycles."
+  },
+  {
+    "engine_id": 32,
+    "qwen_input": {
+      "predicted_rul": 48.998,
+      "uncertainty_std": 5.312,
+      "lower_95_rul": 28.605,
+      "upper_95_rul": 69.392,
+      "actual_rul": 48.0,
+      "prediction_error": 0.998,
+      "absolute_error": 0.998,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 32 has a predicted remaining useful life of 49.0 cycles. The model's calibrated 95% prediction interval is 28.6 to 69.4 cycles. The point prediction overestimates the observed RUL by 1.0 cycles. The observed test-set RUL is 48.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 5.3 cycles."
+  },
+  {
+    "engine_id": 33,
+    "qwen_input": {
+      "predicted_rul": 117.126,
+      "uncertainty_std": 11.064,
+      "lower_95_rul": 74.651,
+      "upper_95_rul": 125.0,
+      "actual_rul": 106.0,
+      "prediction_error": 11.126,
+      "absolute_error": 11.126,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 33 has a predicted remaining useful life of 117.1 cycles. The model's calibrated 95% prediction interval is 74.7 to 125.0 cycles. The point prediction overestimates the observed RUL by 11.1 cycles. The observed test-set RUL is 106.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 11.1 cycles."
+  },
+  {
+    "engine_id": 34,
+    "qwen_input": {
+      "predicted_rul": 6.845,
+      "uncertainty_std": 1.53,
+      "lower_95_rul": 0.972,
+      "upper_95_rul": 12.717,
+      "actual_rul": 7.0,
+      "prediction_error": -0.155,
+      "absolute_error": 0.155,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 34 has a predicted remaining useful life of 6.8 cycles. The model's calibrated 95% prediction interval is 1.0 to 12.7 cycles. The point prediction underestimates the observed RUL by 0.2 cycles. The observed test-set RUL is 7.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.5 cycles."
+  },
+  {
+    "engine_id": 35,
+    "qwen_input": {
+      "predicted_rul": 8.365,
+      "uncertainty_std": 1.374,
+      "lower_95_rul": 3.091,
+      "upper_95_rul": 13.639,
+      "actual_rul": 11.0,
+      "prediction_error": -2.635,
+      "absolute_error": 2.635,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 35 has a predicted remaining useful life of 8.4 cycles. The model's calibrated 95% prediction interval is 3.1 to 13.6 cycles. The point prediction underestimates the observed RUL by 2.6 cycles. The observed test-set RUL is 11.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.4 cycles."
+  },
+  {
+    "engine_id": 36,
+    "qwen_input": {
+      "predicted_rul": 22.52,
+      "uncertainty_std": 3.378,
+      "lower_95_rul": 9.55,
+      "upper_95_rul": 35.49,
+      "actual_rul": 19.0,
+      "prediction_error": 3.52,
+      "absolute_error": 3.52,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 36 has a predicted remaining useful life of 22.5 cycles. The model's calibrated 95% prediction interval is 9.6 to 35.5 cycles. The point prediction overestimates the observed RUL by 3.5 cycles. The observed test-set RUL is 19.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.4 cycles."
+  },
+  {
+    "engine_id": 37,
+    "qwen_input": {
+      "predicted_rul": 24.147,
+      "uncertainty_std": 3.62,
+      "lower_95_rul": 10.249,
+      "upper_95_rul": 38.045,
+      "actual_rul": 21.0,
+      "prediction_error": 3.147,
+      "absolute_error": 3.147,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 37 has a predicted remaining useful life of 24.1 cycles. The model's calibrated 95% prediction interval is 10.2 to 38.0 cycles. The point prediction overestimates the observed RUL by 3.1 cycles. The observed test-set RUL is 21.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.6 cycles."
+  },
+  {
+    "engine_id": 38,
+    "qwen_input": {
+      "predicted_rul": 51.24,
+      "uncertainty_std": 5.933,
+      "lower_95_rul": 28.463,
+      "upper_95_rul": 74.018,
+      "actual_rul": 50.0,
+      "prediction_error": 1.24,
+      "absolute_error": 1.24,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 38 has a predicted remaining useful life of 51.2 cycles. The model's calibrated 95% prediction interval is 28.5 to 74.0 cycles. The point prediction overestimates the observed RUL by 1.2 cycles. The observed test-set RUL is 50.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 5.9 cycles."
+  },
+  {
+    "engine_id": 39,
+    "qwen_input": {
+      "predicted_rul": 117.737,
+      "uncertainty_std": 9.611,
+      "lower_95_rul": 80.84,
+      "upper_95_rul": 125.0,
+      "actual_rul": 142.0,
+      "prediction_error": -24.263,
+      "absolute_error": 24.263,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 39 has a predicted remaining useful life of 117.7 cycles. The model's calibrated 95% prediction interval is 80.8 to 125.0 cycles. The point prediction underestimates the observed RUL by 24.3 cycles. The observed test-set RUL is 142.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.6 cycles."
+  },
+  {
+    "engine_id": 40,
+    "qwen_input": {
+      "predicted_rul": 25.485,
+      "uncertainty_std": 3.993,
+      "lower_95_rul": 10.156,
+      "upper_95_rul": 40.814,
+      "actual_rul": 28.0,
+      "prediction_error": -2.515,
+      "absolute_error": 2.515,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 40 has a predicted remaining useful life of 25.5 cycles. The model's calibrated 95% prediction interval is 10.2 to 40.8 cycles. The point prediction underestimates the observed RUL by 2.5 cycles. The observed test-set RUL is 28.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.0 cycles."
+  },
+  {
+    "engine_id": 41,
+    "qwen_input": {
+      "predicted_rul": 23.077,
+      "uncertainty_std": 3.366,
+      "lower_95_rul": 10.154,
+      "upper_95_rul": 36.0,
+      "actual_rul": 18.0,
+      "prediction_error": 5.077,
+      "absolute_error": 5.077,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 41 has a predicted remaining useful life of 23.1 cycles. The model's calibrated 95% prediction interval is 10.2 to 36.0 cycles. The point prediction overestimates the observed RUL by 5.1 cycles. The observed test-set RUL is 18.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.4 cycles."
+  },
+  {
+    "engine_id": 42,
+    "qwen_input": {
+      "predicted_rul": 7.611,
+      "uncertainty_std": 1.891,
+      "lower_95_rul": 0.351,
+      "upper_95_rul": 14.871,
+      "actual_rul": 10.0,
+      "prediction_error": -2.389,
+      "absolute_error": 2.389,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 42 has a predicted remaining useful life of 7.6 cycles. The model's calibrated 95% prediction interval is 0.4 to 14.9 cycles. The point prediction underestimates the observed RUL by 2.4 cycles. The observed test-set RUL is 10.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.9 cycles."
+  },
+  {
+    "engine_id": 43,
+    "qwen_input": {
+      "predicted_rul": 56.201,
+      "uncertainty_std": 5.734,
+      "lower_95_rul": 34.187,
+      "upper_95_rul": 78.215,
+      "actual_rul": 59.0,
+      "prediction_error": -2.799,
+      "absolute_error": 2.799,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 43 has a predicted remaining useful life of 56.2 cycles. The model's calibrated 95% prediction interval is 34.2 to 78.2 cycles. The point prediction underestimates the observed RUL by 2.8 cycles. The observed test-set RUL is 59.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 5.7 cycles."
+  },
+  {
+    "engine_id": 44,
+    "qwen_input": {
+      "predicted_rul": 106.153,
+      "uncertainty_std": 11.033,
+      "lower_95_rul": 63.797,
+      "upper_95_rul": 125.0,
+      "actual_rul": 109.0,
+      "prediction_error": -2.847,
+      "absolute_error": 2.847,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 44 has a predicted remaining useful life of 106.2 cycles. The model's calibrated 95% prediction interval is 63.8 to 125.0 cycles. The point prediction underestimates the observed RUL by 2.8 cycles. The observed test-set RUL is 109.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 11.0 cycles."
+  },
+  {
+    "engine_id": 45,
+    "qwen_input": {
+      "predicted_rul": 80.278,
+      "uncertainty_std": 7.434,
+      "lower_95_rul": 51.738,
+      "upper_95_rul": 108.819,
+      "actual_rul": 114.0,
+      "prediction_error": -33.722,
+      "absolute_error": 33.722,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 45 has a predicted remaining useful life of 80.3 cycles. The model's calibrated 95% prediction interval is 51.7 to 108.8 cycles. The point prediction underestimates the observed RUL by 33.7 cycles. The observed test-set RUL is 114.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.4 cycles."
+  },
+  {
+    "engine_id": 46,
+    "qwen_input": {
+      "predicted_rul": 34.46,
+      "uncertainty_std": 4.893,
+      "lower_95_rul": 15.674,
+      "upper_95_rul": 53.245,
+      "actual_rul": 47.0,
+      "prediction_error": -12.54,
+      "absolute_error": 12.54,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 46 has a predicted remaining useful life of 34.5 cycles. The model's calibrated 95% prediction interval is 15.7 to 53.2 cycles. The point prediction underestimates the observed RUL by 12.5 cycles. The observed test-set RUL is 47.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.9 cycles."
+  },
+  {
+    "engine_id": 47,
+    "qwen_input": {
+      "predicted_rul": 114.988,
+      "uncertainty_std": 8.536,
+      "lower_95_rul": 82.217,
+      "upper_95_rul": 125.0,
+      "actual_rul": 135.0,
+      "prediction_error": -20.012,
+      "absolute_error": 20.012,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 47 has a predicted remaining useful life of 115.0 cycles. The model's calibrated 95% prediction interval is 82.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 20.0 cycles. The observed test-set RUL is 135.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.5 cycles."
+  },
+  {
+    "engine_id": 48,
+    "qwen_input": {
+      "predicted_rul": 78.239,
+      "uncertainty_std": 7.466,
+      "lower_95_rul": 49.577,
+      "upper_95_rul": 106.9,
+      "actual_rul": 92.0,
+      "prediction_error": -13.761,
+      "absolute_error": 13.761,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 48 has a predicted remaining useful life of 78.2 cycles. The model's calibrated 95% prediction interval is 49.6 to 106.9 cycles. The point prediction underestimates the observed RUL by 13.8 cycles. The observed test-set RUL is 92.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.5 cycles."
+  },
+  {
+    "engine_id": 49,
+    "qwen_input": {
+      "predicted_rul": 16.916,
+      "uncertainty_std": 2.726,
+      "lower_95_rul": 6.45,
+      "upper_95_rul": 27.383,
+      "actual_rul": 21.0,
+      "prediction_error": -4.084,
+      "absolute_error": 4.084,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 49 has a predicted remaining useful life of 16.9 cycles. The model's calibrated 95% prediction interval is 6.4 to 27.4 cycles. The point prediction underestimates the observed RUL by 4.1 cycles. The observed test-set RUL is 21.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.7 cycles."
+  },
+  {
+    "engine_id": 50,
+    "qwen_input": {
+      "predicted_rul": 71.99,
+      "uncertainty_std": 8.661,
+      "lower_95_rul": 38.739,
+      "upper_95_rul": 105.241,
+      "actual_rul": 79.0,
+      "prediction_error": -7.01,
+      "absolute_error": 7.01,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 50 has a predicted remaining useful life of 72.0 cycles. The model's calibrated 95% prediction interval is 38.7 to 105.2 cycles. The point prediction underestimates the observed RUL by 7.0 cycles. The observed test-set RUL is 79.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.7 cycles."
+  },
+  {
+    "engine_id": 51,
+    "qwen_input": {
+      "predicted_rul": 113.593,
+      "uncertainty_std": 7.8,
+      "lower_95_rul": 83.647,
+      "upper_95_rul": 125.0,
+      "actual_rul": 114.0,
+      "prediction_error": -0.407,
+      "absolute_error": 0.407,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 51 has a predicted remaining useful life of 113.6 cycles. The model's calibrated 95% prediction interval is 83.6 to 125.0 cycles. The point prediction underestimates the observed RUL by 0.4 cycles. The observed test-set RUL is 114.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.8 cycles."
+  },
+  {
+    "engine_id": 52,
+    "qwen_input": {
+      "predicted_rul": 30.218,
+      "uncertainty_std": 3.98,
+      "lower_95_rul": 14.94,
+      "upper_95_rul": 45.497,
+      "actual_rul": 29.0,
+      "prediction_error": 1.218,
+      "absolute_error": 1.218,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 52 has a predicted remaining useful life of 30.2 cycles. The model's calibrated 95% prediction interval is 14.9 to 45.5 cycles. The point prediction overestimates the observed RUL by 1.2 cycles. The observed test-set RUL is 29.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.0 cycles."
+  },
+  {
+    "engine_id": 53,
+    "qwen_input": {
+      "predicted_rul": 25.062,
+      "uncertainty_std": 3.209,
+      "lower_95_rul": 12.74,
+      "upper_95_rul": 37.383,
+      "actual_rul": 26.0,
+      "prediction_error": -0.938,
+      "absolute_error": 0.938,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 53 has a predicted remaining useful life of 25.1 cycles. The model's calibrated 95% prediction interval is 12.7 to 37.4 cycles. The point prediction underestimates the observed RUL by 0.9 cycles. The observed test-set RUL is 26.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.2 cycles."
+  },
+  {
+    "engine_id": 54,
+    "qwen_input": {
+      "predicted_rul": 116.767,
+      "uncertainty_std": 9.943,
+      "lower_95_rul": 78.594,
+      "upper_95_rul": 125.0,
+      "actual_rul": 97.0,
+      "prediction_error": 19.767,
+      "absolute_error": 19.767,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 54 has a predicted remaining useful life of 116.8 cycles. The model's calibrated 95% prediction interval is 78.6 to 125.0 cycles. The point prediction overestimates the observed RUL by 19.8 cycles. The observed test-set RUL is 97.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.9 cycles."
+  },
+  {
+    "engine_id": 55,
+    "qwen_input": {
+      "predicted_rul": 117.176,
+      "uncertainty_std": 9.111,
+      "lower_95_rul": 82.196,
+      "upper_95_rul": 125.0,
+      "actual_rul": 137.0,
+      "prediction_error": -19.824,
+      "absolute_error": 19.824,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 55 has a predicted remaining useful life of 117.2 cycles. The model's calibrated 95% prediction interval is 82.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 19.8 cycles. The observed test-set RUL is 137.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.1 cycles."
+  },
+  {
+    "engine_id": 56,
+    "qwen_input": {
+      "predicted_rul": 11.418,
+      "uncertainty_std": 2.18,
+      "lower_95_rul": 3.05,
+      "upper_95_rul": 19.786,
+      "actual_rul": 15.0,
+      "prediction_error": -3.582,
+      "absolute_error": 3.582,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 56 has a predicted remaining useful life of 11.4 cycles. The model's calibrated 95% prediction interval is 3.0 to 19.8 cycles. The point prediction underestimates the observed RUL by 3.6 cycles. The observed test-set RUL is 15.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.2 cycles."
+  },
+  {
+    "engine_id": 57,
+    "qwen_input": {
+      "predicted_rul": 112.718,
+      "uncertainty_std": 10.128,
+      "lower_95_rul": 73.834,
+      "upper_95_rul": 125.0,
+      "actual_rul": 103.0,
+      "prediction_error": 9.718,
+      "absolute_error": 9.718,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 57 has a predicted remaining useful life of 112.7 cycles. The model's calibrated 95% prediction interval is 73.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 9.7 cycles. The observed test-set RUL is 103.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.1 cycles."
+  },
+  {
+    "engine_id": 58,
+    "qwen_input": {
+      "predicted_rul": 39.475,
+      "uncertainty_std": 4.815,
+      "lower_95_rul": 20.988,
+      "upper_95_rul": 57.962,
+      "actual_rul": 37.0,
+      "prediction_error": 2.475,
+      "absolute_error": 2.475,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 58 has a predicted remaining useful life of 39.5 cycles. The model's calibrated 95% prediction interval is 21.0 to 58.0 cycles. The point prediction overestimates the observed RUL by 2.5 cycles. The observed test-set RUL is 37.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 4.8 cycles."
+  },
+  {
+    "engine_id": 59,
+    "qwen_input": {
+      "predicted_rul": 114.194,
+      "uncertainty_std": 8.403,
+      "lower_95_rul": 81.933,
+      "upper_95_rul": 125.0,
+      "actual_rul": 114.0,
+      "prediction_error": 0.194,
+      "absolute_error": 0.194,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 59 has a predicted remaining useful life of 114.2 cycles. The model's calibrated 95% prediction interval is 81.9 to 125.0 cycles. The point prediction overestimates the observed RUL by 0.2 cycles. The observed test-set RUL is 114.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.4 cycles."
+  },
+  {
+    "engine_id": 60,
+    "qwen_input": {
+      "predicted_rul": 120.593,
+      "uncertainty_std": 9.502,
+      "lower_95_rul": 84.113,
+      "upper_95_rul": 125.0,
+      "actual_rul": 100.0,
+      "prediction_error": 20.593,
+      "absolute_error": 20.593,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 60 has a predicted remaining useful life of 120.6 cycles. The model's calibrated 95% prediction interval is 84.1 to 125.0 cycles. The point prediction overestimates the observed RUL by 20.6 cycles. The observed test-set RUL is 100.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.5 cycles."
+  },
+  {
+    "engine_id": 61,
+    "qwen_input": {
+      "predicted_rul": 16.894,
+      "uncertainty_std": 2.613,
+      "lower_95_rul": 6.864,
+      "upper_95_rul": 26.924,
+      "actual_rul": 21.0,
+      "prediction_error": -4.106,
+      "absolute_error": 4.106,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 61 has a predicted remaining useful life of 16.9 cycles. The model's calibrated 95% prediction interval is 6.9 to 26.9 cycles. The point prediction underestimates the observed RUL by 4.1 cycles. The observed test-set RUL is 21.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.6 cycles."
+  },
+  {
+    "engine_id": 62,
+    "qwen_input": {
+      "predicted_rul": 41.46,
+      "uncertainty_std": 5.041,
+      "lower_95_rul": 22.108,
+      "upper_95_rul": 60.812,
+      "actual_rul": 54.0,
+      "prediction_error": -12.54,
+      "absolute_error": 12.54,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 62 has a predicted remaining useful life of 41.5 cycles. The model's calibrated 95% prediction interval is 22.1 to 60.8 cycles. The point prediction underestimates the observed RUL by 12.5 cycles. The observed test-set RUL is 54.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 5.0 cycles."
+  },
+  {
+    "engine_id": 63,
+    "qwen_input": {
+      "predicted_rul": 75.669,
+      "uncertainty_std": 7.78,
+      "lower_95_rul": 45.8,
+      "upper_95_rul": 105.539,
+      "actual_rul": 72.0,
+      "prediction_error": 3.669,
+      "absolute_error": 3.669,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 63 has a predicted remaining useful life of 75.7 cycles. The model's calibrated 95% prediction interval is 45.8 to 105.5 cycles. The point prediction overestimates the observed RUL by 3.7 cycles. The observed test-set RUL is 72.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.8 cycles."
+  },
+  {
+    "engine_id": 64,
+    "qwen_input": {
+      "predicted_rul": 23.237,
+      "uncertainty_std": 3.844,
+      "lower_95_rul": 8.479,
+      "upper_95_rul": 37.994,
+      "actual_rul": 28.0,
+      "prediction_error": -4.763,
+      "absolute_error": 4.763,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 64 has a predicted remaining useful life of 23.2 cycles. The model's calibrated 95% prediction interval is 8.5 to 38.0 cycles. The point prediction underestimates the observed RUL by 4.8 cycles. The observed test-set RUL is 28.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.8 cycles."
+  },
+  {
+    "engine_id": 65,
+    "qwen_input": {
+      "predicted_rul": 120.377,
+      "uncertainty_std": 10.212,
+      "lower_95_rul": 81.172,
+      "upper_95_rul": 125.0,
+      "actual_rul": 128.0,
+      "prediction_error": -7.623,
+      "absolute_error": 7.623,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 65 has a predicted remaining useful life of 120.4 cycles. The model's calibrated 95% prediction interval is 81.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 7.6 cycles. The observed test-set RUL is 128.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.2 cycles."
+  },
+  {
+    "engine_id": 66,
+    "qwen_input": {
+      "predicted_rul": 13.747,
+      "uncertainty_std": 1.996,
+      "lower_95_rul": 6.082,
+      "upper_95_rul": 21.411,
+      "actual_rul": 14.0,
+      "prediction_error": -0.253,
+      "absolute_error": 0.253,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 66 has a predicted remaining useful life of 13.7 cycles. The model's calibrated 95% prediction interval is 6.1 to 21.4 cycles. The point prediction underestimates the observed RUL by 0.3 cycles. The observed test-set RUL is 14.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.0 cycles."
+  },
+  {
+    "engine_id": 67,
+    "qwen_input": {
+      "predicted_rul": 119.945,
+      "uncertainty_std": 10.651,
+      "lower_95_rul": 79.054,
+      "upper_95_rul": 125.0,
+      "actual_rul": 77.0,
+      "prediction_error": 42.945,
+      "absolute_error": 42.945,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 67 has a predicted remaining useful life of 119.9 cycles. The model's calibrated 95% prediction interval is 79.1 to 125.0 cycles. The point prediction overestimates the observed RUL by 42.9 cycles. The observed test-set RUL is 77.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.7 cycles."
+  },
+  {
+    "engine_id": 68,
+    "qwen_input": {
+      "predicted_rul": 10.005,
+      "uncertainty_std": 1.785,
+      "lower_95_rul": 3.15,
+      "upper_95_rul": 16.86,
+      "actual_rul": 8.0,
+      "prediction_error": 2.005,
+      "absolute_error": 2.005,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 68 has a predicted remaining useful life of 10.0 cycles. The model's calibrated 95% prediction interval is 3.2 to 16.9 cycles. The point prediction overestimates the observed RUL by 2.0 cycles. The observed test-set RUL is 8.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.8 cycles."
+  },
+  {
+    "engine_id": 69,
+    "qwen_input": {
+      "predicted_rul": 118.906,
+      "uncertainty_std": 10.862,
+      "lower_95_rul": 77.207,
+      "upper_95_rul": 125.0,
+      "actual_rul": 121.0,
+      "prediction_error": -2.094,
+      "absolute_error": 2.094,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 69 has a predicted remaining useful life of 118.9 cycles. The model's calibrated 95% prediction interval is 77.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 2.1 cycles. The observed test-set RUL is 121.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.9 cycles."
+  },
+  {
+    "engine_id": 70,
+    "qwen_input": {
+      "predicted_rul": 96.378,
+      "uncertainty_std": 8.176,
+      "lower_95_rul": 64.99,
+      "upper_95_rul": 125.0,
+      "actual_rul": 94.0,
+      "prediction_error": 2.378,
+      "absolute_error": 2.378,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 70 has a predicted remaining useful life of 96.4 cycles. The model's calibrated 95% prediction interval is 65.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 2.4 cycles. The observed test-set RUL is 94.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.2 cycles."
+  },
+  {
+    "engine_id": 71,
+    "qwen_input": {
+      "predicted_rul": 115.474,
+      "uncertainty_std": 10.241,
+      "lower_95_rul": 76.155,
+      "upper_95_rul": 125.0,
+      "actual_rul": 118.0,
+      "prediction_error": -2.526,
+      "absolute_error": 2.526,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 71 has a predicted remaining useful life of 115.5 cycles. The model's calibrated 95% prediction interval is 76.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 2.5 cycles. The observed test-set RUL is 118.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.2 cycles."
+  },
+  {
+    "engine_id": 72,
+    "qwen_input": {
+      "predicted_rul": 73.247,
+      "uncertainty_std": 7.205,
+      "lower_95_rul": 45.585,
+      "upper_95_rul": 100.909,
+      "actual_rul": 50.0,
+      "prediction_error": 23.247,
+      "absolute_error": 23.247,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 72 has a predicted remaining useful life of 73.2 cycles. The model's calibrated 95% prediction interval is 45.6 to 100.9 cycles. The point prediction overestimates the observed RUL by 23.2 cycles. The observed test-set RUL is 50.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.2 cycles."
+  },
+  {
+    "engine_id": 73,
+    "qwen_input": {
+      "predicted_rul": 115.385,
+      "uncertainty_std": 9.058,
+      "lower_95_rul": 80.608,
+      "upper_95_rul": 125.0,
+      "actual_rul": 131.0,
+      "prediction_error": -15.615,
+      "absolute_error": 15.615,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 73 has a predicted remaining useful life of 115.4 cycles. The model's calibrated 95% prediction interval is 80.6 to 125.0 cycles. The point prediction underestimates the observed RUL by 15.6 cycles. The observed test-set RUL is 131.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.1 cycles."
+  },
+  {
+    "engine_id": 74,
+    "qwen_input": {
+      "predicted_rul": 110.623,
+      "uncertainty_std": 9.283,
+      "lower_95_rul": 74.984,
+      "upper_95_rul": 125.0,
+      "actual_rul": 126.0,
+      "prediction_error": -15.377,
+      "absolute_error": 15.377,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 74 has a predicted remaining useful life of 110.6 cycles. The model's calibrated 95% prediction interval is 75.0 to 125.0 cycles. The point prediction underestimates the observed RUL by 15.4 cycles. The observed test-set RUL is 126.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.3 cycles."
+  },
+  {
+    "engine_id": 75,
+    "qwen_input": {
+      "predicted_rul": 105.957,
+      "uncertainty_std": 9.527,
+      "lower_95_rul": 69.382,
+      "upper_95_rul": 125.0,
+      "actual_rul": 113.0,
+      "prediction_error": -7.043,
+      "absolute_error": 7.043,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 75 has a predicted remaining useful life of 106.0 cycles. The model's calibrated 95% prediction interval is 69.4 to 125.0 cycles. The point prediction underestimates the observed RUL by 7.0 cycles. The observed test-set RUL is 113.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.5 cycles."
+  },
+  {
+    "engine_id": 76,
+    "qwen_input": {
+      "predicted_rul": 7.74,
+      "uncertainty_std": 1.607,
+      "lower_95_rul": 1.571,
+      "upper_95_rul": 13.91,
+      "actual_rul": 10.0,
+      "prediction_error": -2.26,
+      "absolute_error": 2.26,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 76 has a predicted remaining useful life of 7.7 cycles. The model's calibrated 95% prediction interval is 1.6 to 13.9 cycles. The point prediction underestimates the observed RUL by 2.3 cycles. The observed test-set RUL is 10.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.6 cycles."
+  },
+  {
+    "engine_id": 77,
+    "qwen_input": {
+      "predicted_rul": 26.05,
+      "uncertainty_std": 3.699,
+      "lower_95_rul": 11.847,
+      "upper_95_rul": 40.252,
+      "actual_rul": 34.0,
+      "prediction_error": -7.95,
+      "absolute_error": 7.95,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 77 has a predicted remaining useful life of 26.0 cycles. The model's calibrated 95% prediction interval is 11.8 to 40.3 cycles. The point prediction underestimates the observed RUL by 8.0 cycles. The observed test-set RUL is 34.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.7 cycles."
+  },
+  {
+    "engine_id": 78,
+    "qwen_input": {
+      "predicted_rul": 120.051,
+      "uncertainty_std": 10.221,
+      "lower_95_rul": 80.812,
+      "upper_95_rul": 125.0,
+      "actual_rul": 107.0,
+      "prediction_error": 13.051,
+      "absolute_error": 13.051,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 78 has a predicted remaining useful life of 120.1 cycles. The model's calibrated 95% prediction interval is 80.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 13.1 cycles. The observed test-set RUL is 107.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.2 cycles."
+  },
+  {
+    "engine_id": 79,
+    "qwen_input": {
+      "predicted_rul": 80.962,
+      "uncertainty_std": 8.493,
+      "lower_95_rul": 48.356,
+      "upper_95_rul": 113.568,
+      "actual_rul": 63.0,
+      "prediction_error": 17.962,
+      "absolute_error": 17.962,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 79 has a predicted remaining useful life of 81.0 cycles. The model's calibrated 95% prediction interval is 48.4 to 113.6 cycles. The point prediction overestimates the observed RUL by 18.0 cycles. The observed test-set RUL is 63.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.5 cycles."
+  },
+  {
+    "engine_id": 80,
+    "qwen_input": {
+      "predicted_rul": 99.279,
+      "uncertainty_std": 8.73,
+      "lower_95_rul": 65.764,
+      "upper_95_rul": 125.0,
+      "actual_rul": 90.0,
+      "prediction_error": 9.279,
+      "absolute_error": 9.279,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 80 has a predicted remaining useful life of 99.3 cycles. The model's calibrated 95% prediction interval is 65.8 to 125.0 cycles. The point prediction overestimates the observed RUL by 9.3 cycles. The observed test-set RUL is 90.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.7 cycles."
+  },
+  {
+    "engine_id": 81,
+    "qwen_input": {
+      "predicted_rul": 6.662,
+      "uncertainty_std": 1.403,
+      "lower_95_rul": 1.275,
+      "upper_95_rul": 12.049,
+      "actual_rul": 8.0,
+      "prediction_error": -1.338,
+      "absolute_error": 1.338,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 81 has a predicted remaining useful life of 6.7 cycles. The model's calibrated 95% prediction interval is 1.3 to 12.0 cycles. The point prediction underestimates the observed RUL by 1.3 cycles. The observed test-set RUL is 8.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.4 cycles."
+  },
+  {
+    "engine_id": 82,
+    "qwen_input": {
+      "predicted_rul": 8.236,
+      "uncertainty_std": 1.718,
+      "lower_95_rul": 1.641,
+      "upper_95_rul": 14.832,
+      "actual_rul": 9.0,
+      "prediction_error": -0.764,
+      "absolute_error": 0.764,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 82 has a predicted remaining useful life of 8.2 cycles. The model's calibrated 95% prediction interval is 1.6 to 14.8 cycles. The point prediction underestimates the observed RUL by 0.8 cycles. The observed test-set RUL is 9.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 1.7 cycles."
+  },
+  {
+    "engine_id": 83,
+    "qwen_input": {
+      "predicted_rul": 121.86,
+      "uncertainty_std": 10.663,
+      "lower_95_rul": 80.924,
+      "upper_95_rul": 125.0,
+      "actual_rul": 137.0,
+      "prediction_error": -15.14,
+      "absolute_error": 15.14,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 83 has a predicted remaining useful life of 121.9 cycles. The model's calibrated 95% prediction interval is 80.9 to 125.0 cycles. The point prediction underestimates the observed RUL by 15.1 cycles. The observed test-set RUL is 137.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.7 cycles."
+  },
+  {
+    "engine_id": 84,
+    "qwen_input": {
+      "predicted_rul": 70.716,
+      "uncertainty_std": 7.53,
+      "lower_95_rul": 41.806,
+      "upper_95_rul": 99.626,
+      "actual_rul": 58.0,
+      "prediction_error": 12.716,
+      "absolute_error": 12.716,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 84 has a predicted remaining useful life of 70.7 cycles. The model's calibrated 95% prediction interval is 41.8 to 99.6 cycles. The point prediction overestimates the observed RUL by 12.7 cycles. The observed test-set RUL is 58.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.5 cycles."
+  },
+  {
+    "engine_id": 85,
+    "qwen_input": {
+      "predicted_rul": 122.783,
+      "uncertainty_std": 9.615,
+      "lower_95_rul": 85.871,
+      "upper_95_rul": 125.0,
+      "actual_rul": 118.0,
+      "prediction_error": 4.783,
+      "absolute_error": 4.783,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 85 has a predicted remaining useful life of 122.8 cycles. The model's calibrated 95% prediction interval is 85.9 to 125.0 cycles. The point prediction overestimates the observed RUL by 4.8 cycles. The observed test-set RUL is 118.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.6 cycles."
+  },
+  {
+    "engine_id": 86,
+    "qwen_input": {
+      "predicted_rul": 107.073,
+      "uncertainty_std": 9.14,
+      "lower_95_rul": 71.983,
+      "upper_95_rul": 125.0,
+      "actual_rul": 89.0,
+      "prediction_error": 18.073,
+      "absolute_error": 18.073,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 86 has a predicted remaining useful life of 107.1 cycles. The model's calibrated 95% prediction interval is 72.0 to 125.0 cycles. The point prediction overestimates the observed RUL by 18.1 cycles. The observed test-set RUL is 89.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.1 cycles."
+  },
+  {
+    "engine_id": 87,
+    "qwen_input": {
+      "predicted_rul": 109.086,
+      "uncertainty_std": 9.077,
+      "lower_95_rul": 74.237,
+      "upper_95_rul": 125.0,
+      "actual_rul": 116.0,
+      "prediction_error": -6.914,
+      "absolute_error": 6.914,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 87 has a predicted remaining useful life of 109.1 cycles. The model's calibrated 95% prediction interval is 74.2 to 125.0 cycles. The point prediction underestimates the observed RUL by 6.9 cycles. The observed test-set RUL is 116.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.1 cycles."
+  },
+  {
+    "engine_id": 88,
+    "qwen_input": {
+      "predicted_rul": 117.899,
+      "uncertainty_std": 9.799,
+      "lower_95_rul": 80.279,
+      "upper_95_rul": 125.0,
+      "actual_rul": 115.0,
+      "prediction_error": 2.899,
+      "absolute_error": 2.899,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 88 has a predicted remaining useful life of 117.9 cycles. The model's calibrated 95% prediction interval is 80.3 to 125.0 cycles. The point prediction overestimates the observed RUL by 2.9 cycles. The observed test-set RUL is 115.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.8 cycles."
+  },
+  {
+    "engine_id": 89,
+    "qwen_input": {
+      "predicted_rul": 117.968,
+      "uncertainty_std": 10.598,
+      "lower_95_rul": 77.283,
+      "upper_95_rul": 125.0,
+      "actual_rul": 136.0,
+      "prediction_error": -18.032,
+      "absolute_error": 18.032,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 89 has a predicted remaining useful life of 118.0 cycles. The model's calibrated 95% prediction interval is 77.3 to 125.0 cycles. The point prediction underestimates the observed RUL by 18.0 cycles. The observed test-set RUL is 136.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.6 cycles."
+  },
+  {
+    "engine_id": 90,
+    "qwen_input": {
+      "predicted_rul": 25.062,
+      "uncertainty_std": 3.659,
+      "lower_95_rul": 11.014,
+      "upper_95_rul": 39.11,
+      "actual_rul": 28.0,
+      "prediction_error": -2.938,
+      "absolute_error": 2.938,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 90 has a predicted remaining useful life of 25.1 cycles. The model's calibrated 95% prediction interval is 11.0 to 39.1 cycles. The point prediction underestimates the observed RUL by 2.9 cycles. The observed test-set RUL is 28.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.7 cycles."
+  },
+  {
+    "engine_id": 91,
+    "qwen_input": {
+      "predicted_rul": 19.944,
+      "uncertainty_std": 3.267,
+      "lower_95_rul": 7.4,
+      "upper_95_rul": 32.487,
+      "actual_rul": 38.0,
+      "prediction_error": -18.056,
+      "absolute_error": 18.056,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 91 has a predicted remaining useful life of 19.9 cycles. The model's calibrated 95% prediction interval is 7.4 to 32.5 cycles. The point prediction underestimates the observed RUL by 18.1 cycles. The observed test-set RUL is 38.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.3 cycles."
+  },
+  {
+    "engine_id": 92,
+    "qwen_input": {
+      "predicted_rul": 18.094,
+      "uncertainty_std": 3.215,
+      "lower_95_rul": 5.752,
+      "upper_95_rul": 30.436,
+      "actual_rul": 20.0,
+      "prediction_error": -1.906,
+      "absolute_error": 1.906,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 92 has a predicted remaining useful life of 18.1 cycles. The model's calibrated 95% prediction interval is 5.8 to 30.4 cycles. The point prediction underestimates the observed RUL by 1.9 cycles. The observed test-set RUL is 20.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 3.2 cycles."
+  },
+  {
+    "engine_id": 93,
+    "qwen_input": {
+      "predicted_rul": 46.754,
+      "uncertainty_std": 5.473,
+      "lower_95_rul": 25.742,
+      "upper_95_rul": 67.766,
+      "actual_rul": 85.0,
+      "prediction_error": -38.246,
+      "absolute_error": 38.246,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 93 has a predicted remaining useful life of 46.8 cycles. The model's calibrated 95% prediction interval is 25.7 to 67.8 cycles. The point prediction underestimates the observed RUL by 38.2 cycles. The observed test-set RUL is 85.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 5.5 cycles."
+  },
+  {
+    "engine_id": 94,
+    "qwen_input": {
+      "predicted_rul": 61.561,
+      "uncertainty_std": 6.813,
+      "lower_95_rul": 35.405,
+      "upper_95_rul": 87.716,
+      "actual_rul": 55.0,
+      "prediction_error": 6.561,
+      "absolute_error": 6.561,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 94 has a predicted remaining useful life of 61.6 cycles. The model's calibrated 95% prediction interval is 35.4 to 87.7 cycles. The point prediction overestimates the observed RUL by 6.6 cycles. The observed test-set RUL is 55.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 6.8 cycles."
+  },
+  {
+    "engine_id": 95,
+    "qwen_input": {
+      "predicted_rul": 115.316,
+      "uncertainty_std": 9.086,
+      "lower_95_rul": 80.434,
+      "upper_95_rul": 125.0,
+      "actual_rul": 128.0,
+      "prediction_error": -12.684,
+      "absolute_error": 12.684,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 95 has a predicted remaining useful life of 115.3 cycles. The model's calibrated 95% prediction interval is 80.4 to 125.0 cycles. The point prediction underestimates the observed RUL by 12.7 cycles. The observed test-set RUL is 128.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 9.1 cycles."
+  },
+  {
+    "engine_id": 96,
+    "qwen_input": {
+      "predicted_rul": 118.177,
+      "uncertainty_std": 8.767,
+      "lower_95_rul": 84.518,
+      "upper_95_rul": 125.0,
+      "actual_rul": 137.0,
+      "prediction_error": -18.823,
+      "absolute_error": 18.823,
+      "actual_inside_interval": false
+    },
+    "explanation": "Engine 96 has a predicted remaining useful life of 118.2 cycles. The model's calibrated 95% prediction interval is 84.5 to 125.0 cycles. The point prediction underestimates the observed RUL by 18.8 cycles. The observed test-set RUL is 137.0 cycles. The observed RUL falls outside the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.8 cycles."
+  },
+  {
+    "engine_id": 97,
+    "qwen_input": {
+      "predicted_rul": 95.533,
+      "uncertainty_std": 8.694,
+      "lower_95_rul": 62.155,
+      "upper_95_rul": 125.0,
+      "actual_rul": 82.0,
+      "prediction_error": 13.533,
+      "absolute_error": 13.533,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 97 has a predicted remaining useful life of 95.5 cycles. The model's calibrated 95% prediction interval is 62.2 to 125.0 cycles. The point prediction overestimates the observed RUL by 13.5 cycles. The observed test-set RUL is 82.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 8.7 cycles."
+  },
+  {
+    "engine_id": 98,
+    "qwen_input": {
+      "predicted_rul": 74.215,
+      "uncertainty_std": 7.502,
+      "lower_95_rul": 45.414,
+      "upper_95_rul": 103.017,
+      "actual_rul": 59.0,
+      "prediction_error": 15.215,
+      "absolute_error": 15.215,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 98 has a predicted remaining useful life of 74.2 cycles. The model's calibrated 95% prediction interval is 45.4 to 103.0 cycles. The point prediction overestimates the observed RUL by 15.2 cycles. The observed test-set RUL is 59.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 7.5 cycles."
+  },
+  {
+    "engine_id": 99,
+    "qwen_input": {
+      "predicted_rul": 119.392,
+      "uncertainty_std": 10.137,
+      "lower_95_rul": 80.473,
+      "upper_95_rul": 125.0,
+      "actual_rul": 117.0,
+      "prediction_error": 2.392,
+      "absolute_error": 2.392,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 99 has a predicted remaining useful life of 119.4 cycles. The model's calibrated 95% prediction interval is 80.5 to 125.0 cycles. The point prediction overestimates the observed RUL by 2.4 cycles. The observed test-set RUL is 117.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 10.1 cycles."
+  },
+  {
+    "engine_id": 100,
+    "qwen_input": {
+      "predicted_rul": 13.93,
+      "uncertainty_std": 2.356,
+      "lower_95_rul": 4.887,
+      "upper_95_rul": 22.973,
+      "actual_rul": 20.0,
+      "prediction_error": -6.07,
+      "absolute_error": 6.07,
+      "actual_inside_interval": true
+    },
+    "explanation": "Engine 100 has a predicted remaining useful life of 13.9 cycles. The model's calibrated 95% prediction interval is 4.9 to 23.0 cycles. The point prediction underestimates the observed RUL by 6.1 cycles. The observed test-set RUL is 20.0 cycles. The observed RUL falls within the calibrated 95% prediction interval. MC Dropout uncertainty standard deviation is 2.4 cycles."
+  }
+]
