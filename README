@@ -1,0 +1,46 @@
+# Explainable and Uncertainty-Aware LSTM-Based Digital Twin for Predictive Maintenance
+
+## Overview
+An AI-powered predictive maintenance framework that uses LSTM-based Remaining Useful Life (RUL) prediction to monitor turbofan engine health and estimate potential failures.
+
+## Key Features
+- LSTM-based Remaining Useful Life (RUL) prediction.
+- Monte Carlo Dropout for uncertainty estimation.
+- SHAP-based explainable AI for sensor-level interpretation.
+- Concept drift detection and localization.
+- AI-generated maintenance explanations using Qwen.
+- Interactive 3D digital twin dashboard.
+- PDF maintenance report generation.
+
+## Technologies Used
+- Python
+- TensorFlow / PyTorch (as applicable to the implementation)
+- React.js
+- Vite
+- JavaScript
+- SHAP
+- Ollama – Qwen
+- NASA C-MAPSS FD001 Dataset
+
+## Model Architecture
+LSTM (64 units) → Dropout → LSTM (32 units) → Dropout → Dense (32) → RUL Prediction.
+
+## Model Performance
+
+| Metric | Result |
+|---|---:|
+| MAE | 10.17 |
+| RMSE | 13.77 |
+| R² Score | 0.8902 |
+| Prediction Interval Coverage | 85% |
+
+## Dataset
+NASA C-MAPSS Turbofan Engine Degradation Dataset (FD001).
+
+## Installation and Execution
+Installation and execution instructions will be provided for the frontend and backend.
+
+## Author
+Bala Samarsitha M
+
+VIT Chennai – Integrated M.Tech, Software Engineering
